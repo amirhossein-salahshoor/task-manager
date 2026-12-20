@@ -1,6 +1,6 @@
 console.log("Task Manager API Started!");
-const appName = "Main Task Manager";
-console.log(appName);
+
+const appName = "Main & Login Task Manager";
 console.log("amir");
 console.log("New feature added");
 console.log("cccaaaammm");
